@@ -48,7 +48,7 @@ dependencies {
     implementation(libs.androidx.compose.material3)
 
     //navigation
-    implementation(libs.androidx.navigation.runtime.ktx)
+    //implementation(libs.androidx.navigation.runtime.ktx)
     implementation(libs.androidx.navigation.compose)
 
 
